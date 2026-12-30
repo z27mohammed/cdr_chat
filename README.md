@@ -114,6 +114,7 @@ Discord: https://discord.gg/N7MJxzhPAS (#support, #bug-reports). English, Italia
 
 **Want more of this on your server?** [HUD Pro](https://cedarscripts.gumroad.com/l/cdr-hud-pro) (€19.99): players move every element themselves. **[Try it](https://z27mohammed.github.io/cedar-demos/hud-pro/)** · [Cedar UI](https://cedarscripts.gumroad.com/l/cdr-ui) (€19.99): menus, dialogs, notifications and progress bars in one style. **[Try it](https://z27mohammed.github.io/cedar-demos/ui/)** · [Both together](https://cedarscripts.gumroad.com/l/cdr-interface-pack) for €29.99.
 
+- **Free:** [cdr_chess](https://github.com/z27mohammed/cdr_chess), chess at a table, others can watch live. **[Play it in your browser](https://z27mohammed.github.io/cedar-demos/chess/)**
 - **Free:** [cdr_boombox](https://github.com/z27mohammed/cdr_boombox), a boombox everybody nearby hears, with its own music. **[Hear it in your browser](https://z27mohammed.github.io/cedar-demos/boombox/)**
 - **Free:** [cdr_pocket](https://github.com/z27mohammed/cdr_pocket), a phone game for LB Phone and sd-phone. **[Play it in your browser](https://z27mohammed.github.io/cedar-demos/pocket/)**
 - **Free:** [cdr_skyline](https://github.com/z27mohammed/cdr_skyline), an arcade cabinet game with leaderboards. **[Play it in your browser](https://z27mohammed.github.io/cedar-demos/skyline/)**
